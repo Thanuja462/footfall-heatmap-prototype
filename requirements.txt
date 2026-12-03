@@ -1,0 +1,7 @@
+ultralytics>=8.3
+lap>=0.5
+opencv-python>=4.8
+numpy
+matplotlib
+pandas
+streamlit>=1.30

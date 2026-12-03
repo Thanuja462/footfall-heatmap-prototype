@@ -1,0 +1,5 @@
+{
+  "_comment": "Optional. Click 4 points on the ground in the camera image (pixels, enhanced 640px-wide frame) and give their real positions on the floor in metres. Use when the site can be measured; otherwise self-calibration is used.",
+  "image_points":    [[120, 420], [560, 430], [470, 180], [210, 175]],
+  "ground_points_m": [[0, 0],     [8, 0],     [8, 15],    [0, 15]]
+}

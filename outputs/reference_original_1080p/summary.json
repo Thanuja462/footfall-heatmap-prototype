@@ -1,0 +1,92 @@
+{
+  "video": "cse_dept.mp4",
+  "source_resolution": "1920x1080",
+  "fps": 25.044722719141323,
+  "frames": 560,
+  "duration_s": 22.4,
+  "processing_time_s": 64.1,
+  "unique_footfall": 37,
+  "avg_people_in_view": 7.24,
+  "max_people_in_view": 13,
+  "peak_kernel_density_p_m2": 1.299,
+  "peak_time_s": 16.3,
+  "mapped_area_m": "18 x 18",
+  "los_frame_share": {
+    "A": 0.229,
+    "B": 0.0,
+    "C": 0.452,
+    "D": 0.32,
+    "E": 0.0,
+    "F": 0.0
+  },
+  "top_hotspots": [
+    {
+      "zone": "R7C3",
+      "x_m": "-5..-3",
+      "depth_m": "10..12",
+      "person_seconds": 16.342933654785156,
+      "peak_density_p_m2": 0.75
+    },
+    {
+      "zone": "R9C6",
+      "x_m": "1..3",
+      "depth_m": "6..8",
+      "person_seconds": 11.571752548217773,
+      "peak_density_p_m2": 1.0
+    },
+    {
+      "zone": "R6C4",
+      "x_m": "-3..-1",
+      "depth_m": "12..14",
+      "person_seconds": 11.196249961853027,
+      "peak_density_p_m2": 0.75
+    },
+    {
+      "zone": "R7C4",
+      "x_m": "-3..-1",
+      "depth_m": "10..12",
+      "person_seconds": 10.534655570983887,
+      "peak_density_p_m2": 0.75
+    },
+    {
+      "zone": "R6C5",
+      "x_m": "-1..1",
+      "depth_m": "12..14",
+      "person_seconds": 9.812686920166016,
+      "peak_density_p_m2": 0.75
+    }
+  ],
+  "calibration": {
+    "mode": "self_calibrated",
+    "y_horizon": 93.08369142615777,
+    "cam_height_m": 3.8231388210525457,
+    "focal_px": 1662.7687752661222,
+    "cx": 960.0,
+    "img_w": 1920,
+    "img_h": 1080,
+    "slope": 0.44466080871527813,
+    "intercept": -41.390669507758716,
+    "bands": 7,
+    "samples": 3216,
+    "band_y": [
+      434.3548278808594,
+      498.1552734375,
+      596.733642578125,
+      663.816650390625,
+      749.6149291992188,
+      849.466796875,
+      945.6947021484375
+    ],
+    "band_h": [
+      157.01010131835938,
+      188.025146484375,
+      222.43898010253906,
+      229.59457397460938,
+      302.1751251220703,
+      327.0907287597656,
+      390.6610107421875
+    ],
+    "person_height_m": 1.7,
+    "hfov_deg": 60.0
+  }
+}
