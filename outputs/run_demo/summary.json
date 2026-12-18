@@ -1,0 +1,90 @@
+{
+  "video": "lowq_cse_dept.mp4",
+  "source_resolution": "480x270",
+  "fps": 25.045,
+  "frames": 560,
+  "duration_s": 22.4,
+  "processing_time_s": 342.3,
+  "unique_footfall": 30,
+  "avg_people_in_view": 5.38,
+  "max_people_in_view": 11,
+  "peak_kernel_density_p_m2": 1.322,
+  "peak_time_s": 14.2,
+  "mapped_area_m": "16 x 19",
+  "los_frame_share": {
+    "A": 0.52,
+    "B": 0.0,
+    "C": 0.364,
+    "D": 0.116,
+    "E": 0.0,
+    "F": 0.0
+  },
+  "top_hotspots": [
+    {
+      "zone": "R9C6",
+      "x_m": "2..4",
+      "depth_m": "6..8",
+      "person_seconds": 12.805304527282715,
+      "peak_density_p_m2": 0.5
+    },
+    {
+      "zone": "R9C5",
+      "x_m": "-0..2",
+      "depth_m": "6..8",
+      "person_seconds": 10.192972183227539,
+      "peak_density_p_m2": 1.0
+    },
+    {
+      "zone": "R6C3",
+      "x_m": "-4..-2",
+      "depth_m": "12..14",
+      "person_seconds": 8.43797492980957,
+      "peak_density_p_m2": 0.75
+    },
+    {
+      "zone": "R7C3",
+      "x_m": "-4..-2",
+      "depth_m": "10..12",
+      "person_seconds": 7.084405422210693,
+      "peak_density_p_m2": 0.5
+    },
+    {
+      "zone": "R6C4",
+      "x_m": "-2..-0",
+      "depth_m": "12..14",
+      "person_seconds": 6.4994096755981445,
+      "peak_density_p_m2": 0.5
+    }
+  ],
+  "calibration": {
+    "mode": "self_calibrated",
+    "y_horizon": 59.317919511060495,
+    "cam_height_m": 3.2397108110722344,
+    "focal_px": 554.2562584220408,
+    "cx": 320.0,
+    "img_w": 640,
+    "img_h": 360,
+    "slope": 0.5247381939739731,
+    "intercept": -31.12637795452739,
+    "bands": 6,
+    "samples": 1674,
+    "band_y": [
+      169.14055633544922,
+      196.54696655273438,
+      222.37167358398438,
+      246.97412109375,
+      287.3759765625,
+      317.9163513183594
+    ],
+    "band_h": [
+      59.911346435546875,
+      72.22069931030273,
+      77.6480712890625,
+      101.52304077148438,
+      125.37106323242188,
+      132.36138916015625
+    ],
+    "person_height_m": 1.7,
+    "hfov_deg": 60.0
+  }
+}
